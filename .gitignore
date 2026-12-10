@@ -1,0 +1,5 @@
+lib/mysql-connector-j-*/src/
+lib/mysql-connector-j-*/docs/
+out/
+.idea/
+*.iml
