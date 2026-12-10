@@ -1,4 +1,3 @@
--- Run this in phpMyAdmin (XAMPP) > Import, or the SQL tab.
 CREATE DATABASE IF NOT EXISTS banking_db;
 USE banking_db;
 
